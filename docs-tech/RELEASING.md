@@ -18,9 +18,13 @@
      --notes "$(awk '/^## \[X.Y.Z\]/{f=1;next} /^## \[/{f=0} f' CHANGELOG.md)"
    ```
 
-6. AUR: in [`packaging/aur/`](../packaging/aur/PKGBUILD) set `pkgver`, reset
-   `pkgrel=1`, put the new sdist's sha256 (PyPI shows it) into `PKGBUILD` and
-   `.SRCINFO`, then push both to `ssh://aur@aur.archlinux.org/certbot-dns-nicmanager.git`.
+6. AUR: **deferred.** AUR account registration is currently closed and there is
+   no maintainer account yet, so the push below cannot be run. Keep the files
+   in step with each release anyway, so the upload is a single copy once an
+   account exists: in [`packaging/aur/`](../packaging/aur/PKGBUILD) set
+   `pkgver`, reset `pkgrel=1`, put the new sdist's sha256 (PyPI shows it) into
+   `PKGBUILD` and `.SRCINFO`, then push both to
+   `ssh://aur@aur.archlinux.org/certbot-dns-nicmanager.git`.
 
 Versioning: SemVer. A dependency floor raised to fix a bug is a patch release.
 

@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+- **Python 3.10 is no longer supported.** It reached end of life on 2026-10-01;
+  `requires-python` is now `>=3.11`, and 3.10 is gone from the classifiers, the
+  CI matrix and the tooling targets. Dropping a supported interpreter is a
+  breaking change for anyone still on 3.10.
+
 ### Fixed
 - **The link test missed anchors on the repository front page.** 1.1.3 said
   every link and anchor is checked, but a link such as

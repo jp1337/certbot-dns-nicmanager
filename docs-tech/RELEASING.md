@@ -45,7 +45,7 @@ without repository activity; re-enable it under *Actions* if that happens.
   check them, run the suite against exactly those versions (certbot 2.0.0 needs
   the libraries of its time):
   ```bash
-  uv venv --python 3.10 /tmp/floor
+  uv venv --python 3.11 /tmp/floor
   VIRTUAL_ENV=/tmp/floor uv pip install --exclude-newer 2022-12-01 \
     --exclude-newer-package pyotp=2030-01-01 --exclude-newer-package requests=2030-01-01 \
     --exclude-newer-package requests-mock=2030-01-01 \

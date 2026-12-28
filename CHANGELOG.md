@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-28
+
 ### Changed
 - **Python 3.10 is no longer supported.** It reached end of life on 2026-10-01;
   `requires-python` is now `>=3.11`, and 3.10 is gone from the classifiers, the
@@ -242,7 +244,8 @@ renewal via certbot's systemd timer).
   with a name/content lookup fallback.
 - Test suite covering create, delete, zone walking, and API error handling.
 
-[Unreleased]: https://github.com/jp1337/certbot-dns-nicmanager/compare/v1.1.3...HEAD
+[Unreleased]: https://github.com/jp1337/certbot-dns-nicmanager/compare/v2.0.0...HEAD
+[2.0.0]: https://github.com/jp1337/certbot-dns-nicmanager/compare/v1.1.3...v2.0.0
 [1.1.3]: https://github.com/jp1337/certbot-dns-nicmanager/compare/v1.1.2...v1.1.3
 [1.1.2]: https://github.com/jp1337/certbot-dns-nicmanager/compare/v1.1.1...v1.1.2
 [1.1.1]: https://github.com/jp1337/certbot-dns-nicmanager/compare/v1.1.0...v1.1.1

@@ -72,7 +72,7 @@ Certbot came from `snap`, run Certbot from a `pip` environment with both package
   host keeps service names out of
   [Certificate Transparency](https://certificate.transparency.dev/)
 - **Small and tested** — three runtime dependencies, typed, ~95 % test coverage,
-  Python 3.10 to 3.15, in production since June 2026
+  Python 3.11 to 3.15, in production since June 2026
 
 ## Credentials
 

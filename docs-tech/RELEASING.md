@@ -59,8 +59,9 @@ without repository activity; re-enable it under *Actions* if that happens.
   ```
 - **Renovate** ([`renovate.json`](../renovate.json)) raises the pull requests:
   GitHub Actions pinned to commit digests, pre-commit hooks, security fixes at
-  any time. Actions and hook updates below major merge themselves once CI is
-  green; runtime dependencies and majors wait for review. The Dependency
-  Dashboard (an issue) can trigger a run immediately.
+  any time. Review and merge GitHub Actions and pre-commit updates manually:
+  Renovate automerge is disabled for both while `main` does not enforce
+  required CI checks. Runtime dependency updates also wait for review. The
+  Dependency Dashboard issue lists pending updates.
 - Dependabot is off for updates; its security *alerts* stay on, Renovate reads
   them.
